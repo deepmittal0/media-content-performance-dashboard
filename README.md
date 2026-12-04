@@ -1,5 +1,7 @@
 # Media Content Performance Dashboard
 
+![Who watched to the end? Divide completed views by starts to compare completion rates across titles. title: Interview   ·   completion pct: 82.5](assets/project-illustration.jpg)
+
 **Portfolio project #4**  
 **Target roles:** Analyst, AI, Risk, Procurement  
 **Suggested stack:** Power BI, SQL, Power Query
