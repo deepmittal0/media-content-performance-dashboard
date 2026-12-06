@@ -1,13 +1,19 @@
-# Media Content Performance Dashboard
+# Media Content Performance Analysis
 
-![Who watched to the end? Divide completed views by starts to compare completion rates across titles. title: Interview   ·   completion pct: 82.5](assets/project-illustration.jpg)
+![Project illustration](assets/project-illustration.jpg)
 
-**Portfolio project #4**  
-**Target roles:** Analyst, AI, Risk, Procurement  
-**Suggested stack:** Power BI, SQL, Power Query
+## Problem and solution
+Measures completion rates with input validation and explicit treatment of zero-view titles.
 
-## Status
-Starter scaffold. Define requirements, implement the core workflow, add tests, document setup and limitations, and include only results you have actually measured.
+## Quick start
+Python 3.11+; standard library only.
 
-## Data and security
-Use synthetic or authorized data only. Keep API keys in environment variables and do not commit credentials or personal/confidential data.
+```bash
+python media_metrics.py 200 165
+python -m unittest discover -s tests
+```
+
+## Limitations
+Command-line metric baseline; Power BI dashboards and platform ingestion are not included.
+
+All examples are synthetic.
